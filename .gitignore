@@ -1,0 +1,45 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+*.code-workspace
+
+# Build
+target/
+build/
+dist/
+
+# Dependencies
+.classpath
+.project
+.settings/
+node_modules/
+
+# Logs
+logs/
+*.log
+log.txt
+
+# Screenshots
+screenshots/
+
+# Reports
+test-output/
+extent-reports/
+report/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# Environment
+.env
+.env.local

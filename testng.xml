@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Selenium Framework Test Suite" verbose="2">
+    <test name="Home Page Tests">
+        <classes>
+            <class name="com.selenium.tests.HomePageTest"/>
+        </classes>
+    </test>
+
+    <test name="Search Tests">
+        <classes>
+            <class name="com.selenium.tests.SearchTest"/>
+        </classes>
+    </test>
+
+    <test name="Product Page Tests">
+        <classes>
+            <class name="com.selenium.tests.ProductPageTest"/>
+        </classes>
+    </test>
+</suite>
